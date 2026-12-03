@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Monochrome (themed icon) layer v7 (v0.1.35) — the Prismatic Vault
+     (concept C), same geometry as ic_launcher_foreground.xml, but EVERYTHING
+     single-colour white, including the top chevron (no purple in the
+     monochrome layer). Source: ~/workspace/geode-logo/prismatic-vault.svg.
+     Same 0.5 centre scale as the foreground, so the mark keeps the same
+     breathing room (~44x35dp, ~41% of the circle). The launcher tints
+     this for Nothing / themed icons in light and dark. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="256"
+    android:viewportHeight="256">
+    <group
+        android:scaleX="0.5"
+        android:scaleY="0.5"
+        android:pivotX="128"
+        android:pivotY="128">
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M128,24 L204,67.9 L174,85.2 L128,58.6 L76,88.6 L46,71.3 Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M46,84.5 L76,101.8 L76,154.2 L46,136.9 Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M46,150.1 L76,167.4 L128,197.4 L180,167.4 L180,132 L138,156.2 L138,126 L210,84.5 L210,184.7 L128,232 L46,184.7 Z" />
+    </group>
+</vector>

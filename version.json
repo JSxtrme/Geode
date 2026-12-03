@@ -1,0 +1,7 @@
+{
+  "versionCode": 47,
+  "versionName": "1.0.0",
+  "apkUrl": "https://github.com/JSxtrme/Geode/releases/download/v1.0.0/geode-1.0.0-release.apk",
+  "changelog": "First stable release.\nInstagram + Facebook reels, fully native — no WebView, no login.\nShare as text or as image.\nCard → Detail FLIP animation (400ms).\nIn-app updates.\nAMOLED mode.\nPrismatic Vault logo + redesigned Settings.\nKeyboard fix.\nPrivate by design — BYOK, no account, no server.\nAbout 1.7 MB APK, ~7 MB installed.",
+  "sha256": "4483aa55a1962f53725c40cd656c4588f63fcef60b206884fb46f5fd3df8f9a5"
+}
