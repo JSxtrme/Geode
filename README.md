@@ -34,7 +34,7 @@ Geode fixes the last step. Share a reel from Instagram, Facebook, or YouTube Sho
   <img src="assets/screenshot-detail.png" width="320" alt="Geode detail — key takeaways and summary">
 </p>
 
-<p align="center"><em>Library and detail views (renders). The recipe card is a stand-in made for this README — the app's own seeded samples are the anime, JEE and website cards.</em></p>
+<p align="center"><em>Library and detail views (renders). The cards shown are mockups made for this README — a fresh install starts with an empty library.</em></p>
 
 ## Features
 
