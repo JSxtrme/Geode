@@ -55,7 +55,7 @@ Geode fixes the last step. Share a reel from Instagram, Facebook, or YouTube Sho
 
 Grab the latest APK from the [Releases](https://github.com/JSxtrme/Geode/releases) tab and install it on your phone. Every release is signed with the same key, so updates install over the previous version — no uninstall needed.
 
-Geode is in beta — expect rough edges, and please report bugs on GitHub.
+Geode 1.0.0 is stable — please report bugs on GitHub.
 
 ## Get your free API key
 
